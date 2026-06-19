@@ -1,0 +1,20 @@
+E|Cuando llegas a una fiesta donde no conoces a nadie...|Te acercas a presentarte con varias personas facilmente|Prefieres esperar a que alguien se acerque a ti
+E|Despues de un dia largo y agotador, como recargas energia?|Saliendo con amigos o haciendo planes sociales|Quedandote solo en casa descansando
+E|En una reunion de trabajo o escuela, generalmente...|Participas activamente y compartes tus ideas en voz alta|Prefieres escuchar y solo hablas cuando es necesario
+E|Si tuvieras un fin de semana libre sin planes, probablemente...|Organizarias algo con amigos o familia|Disfrutarias de tiempo para ti mismo sin compromisos
+E|Cuando conoces gente nueva...|Entablas conversacion con facilidad y rapidez|Te toma tiempo sentirte comodo con personas desconocidas
+S|Cuando aprendes algo nuevo, prefieres...|Ejemplos concretos y situaciones reales|Entender los conceptos y teorias detras del tema
+S|Al resolver un problema, tu primer instinto es...|Basarte en lo que ha funcionado antes y en datos reales|Buscar soluciones creativas o poco convencionales
+S|Cuando describes algo a alguien, tiendes a...|Dar detalles precisos y hechos concretos|Usar metaforas, analogias o ideas abstractas
+S|En tu vida diaria, prefieres enfocarte en...|Lo que esta pasando aqui y ahora, el presente|Las posibilidades futuras y lo que podria llegar a ser
+S|Si tuvieras que elegir un hobbie, preferias...|Algo practico como cocinar, construir o deportes|Algo imaginativo como escribir, disenar o idear proyectos
+T|Cuando un amigo te cuenta un problema personal, tu reaccion natural es...|Ayudarle a analizar la situacion y encontrar una solucion logica|Escucharle, darle apoyo emocional y hacerle sentir comprendido
+T|Al tomar una decision importante, le das mas peso a...|La logica, los datos y lo que es objetivamente correcto|Los valores personales y como afectara a las personas involucradas
+T|Si tuvieras que dar retroalimentacion critica a alguien...|Eres directo y honesto aunque pueda incomodar|Cuidas mucho las palabras para no herir sus sentimientos
+T|Cuando ves una injusticia, tu reaccion principal es...|Analizar que salio mal y como corregirlo sistematicamente|Sentir indignacion y preocuparte por las personas afectadas
+T|En una discusion, lo que mas te importa es...|Llegar a la verdad y al argumento mas logico|Que todos se sientan escuchados y el ambiente sea armonioso
+J|En tu vida diaria, generalmente...|Tienes rutinas y horarios bien definidos que sigues|Vas adaptandote segun como se presente el dia
+J|Cuando tienes un proyecto o tarea, prefieres...|Planificarlo desde el principio y seguir un orden claro|Empezar y ir tomando decisiones sobre la marcha
+J|Antes de salir de viaje, tu maleta esta...|Lista con dias de anticipacion, todo bien organizado|Empacada el dia anterior o incluso el mismo dia
+J|Cuando tienes multiples pendientes, tu reaccion es...|Hacer una lista y tachar tareas una por una|Atender lo que se siente mas urgente en el momento
+J|Al terminar el dia, te sientes mejor si...|Completaste todo lo que tenias planeado|Tuviste flexibilidad para hacer lo que se fue presentando
